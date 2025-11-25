@@ -34,6 +34,7 @@ qt_add_qml_module(CustomModule
         res/Custom/Widgets/CustomToolBarButton.qml
         res/Custom/Widgets/CustomVehicleButton.qml
     NO_PLUGIN
+    SOURCES src/SpraySystem/SpraySystemController.h src/SpraySystem/SpraySystemController.cc
 )
 
 set(CUSTOM_SOURCES
